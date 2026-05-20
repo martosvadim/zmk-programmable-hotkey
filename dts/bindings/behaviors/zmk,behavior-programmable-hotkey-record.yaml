@@ -1,0 +1,5 @@
+description: Runtime-programmable hotkey recording behavior
+
+compatible: "zmk,behavior-programmable-hotkey-record"
+
+include: one_param.yaml

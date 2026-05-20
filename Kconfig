@@ -1,0 +1,6 @@
+config ZMK_BEHAVIOR_PROGRAMMABLE_HOTKEY
+    bool "Programmable hotkey slots"
+    select SETTINGS
+    help
+      Adds runtime-programmable hotkey slots. Each slot stores one HID keycode
+      plus modifiers in Zephyr settings and can be recorded from the keymap.

@@ -1,0 +1,11 @@
+description: Runtime-programmable hotkey playback behavior
+
+compatible: "zmk,behavior-programmable-hotkey"
+
+include: one_param.yaml
+
+properties:
+  defaults:
+    type: array
+    required: false
+    description: Default encoded HID keycodes for slots that have not been recorded.
